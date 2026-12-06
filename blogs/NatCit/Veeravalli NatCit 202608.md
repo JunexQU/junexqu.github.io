@@ -44,9 +44,5 @@ title: Veeravalli, S.G., Blei, A.M., Friesen, J. et al. Hidden living-condition 
 <img src="/blogs/review.assets/NatCit/Veeravalli NatCit 20260806.png">
 </center>
 
-<center>
-<img src="/blogs/review.assets/NatCit/Veeravalli NatCit 20260807.png">
-</center>
-
 ### **Coding Reference:**
 - [Python](https://github.com/saiga143/citysegmentdeprivation)
