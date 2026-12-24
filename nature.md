@@ -145,6 +145,7 @@ title: Nature Review
 - [Milovanoff, A., Posen, I.D. & MacLean, H.L. Electrification of light-duty vehicle fleet alone will not meet mitigation targets. Nat. Clim. Chang. 10, 1102–1107 (2020)](blogs/Milovanoff 2020.md)
 
 ### Nature Cities
+- [Cabrera, C., González-Leonardo, M., Nasuto, A. et al. Sustained changes to urban mobility after COVID-19 reinforced socioeconomic inequalities in Argentina, Chile and Colombia. Nat Commun 17, 11834 (2026)](blogs/NatCit/Cabrera NatCit 202611.md)
 - [Li, W., Han, Y., Batty, M. et al. The spatial reach of mobility interactions in urban systems. Nat Cities 3, 1107–1117 (2026)](blogs/NatCit/Li NatCit 202610.md)
 - [Huang, K., Lu, M. Nested economies of scale in global city mass. Nat Cities 3, 1035–1045 (2026)](blogs/NatCit/Huang NatCit 202610.md)
 - [Veeravalli, S.G., Blei, A.M., Friesen, J. et al. Hidden living-condition deficits in small and medium-sized cities. Nat Cities 3, 1021–1034 (2026)](blogs/NatCit/Veeravalli NatCit 202608.md)
